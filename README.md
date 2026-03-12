@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://avsops.com/images/avsops-logo.png" alt="AVSOPS Logo" width="350">
 </p>
-
+<h1>American Veterans Service Organizations & Patriotic Societies</h1>
 <h2 align="center">The Veterans & Patriots Network</h2>
 <p align="center">
   A free, open, organization-agnostic national directory of veteran service organizations<br>
